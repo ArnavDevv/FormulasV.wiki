@@ -1,3 +1,3 @@
-Welcome to the FormulasV wiki!
+## Welcome to the FormulasV wiki!
 It was a very pleasant project to work on but due to undisclosable reasons I have decided to discontinue and open source this project 🎉.
-Cheers 🥳 Arnav
+<br> Cheers 🥳 Arnav
